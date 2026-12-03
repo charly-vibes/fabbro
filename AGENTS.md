@@ -322,7 +322,7 @@ When a new plan is approved:
 ### Why bd?
 
 - Dependency-aware: Track blockers and relationships between issues
-- Git-friendly: issues.jsonl is committed to git (source of truth)
+- Git-friendly: issues.jsonl is committed to git (the committed export; the live per-machine DB is the store)
 - Agent-optimized: JSON output, ready work detection, discovered-from links
 - Prevents duplicate tracking systems and confusion
 
